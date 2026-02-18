@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Premium Image Gallery</h1>
+
+<input type="text" id="searchInput" placeholder="Search images...">
+
+<div class="buttons">
+    <button class="active" data-category="all">All</button>
+    <button data-category="nature">Nature</button>
+    <button data-category="animals">Animals</button>
+    <button data-category="tech">Technology</button>
+    <button data-category="travel">Travel</button>
+    <button data-category="food">Food</button>
+</div>
+
+<div class="gallery"></div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+
+    <span class="close">&times;</span>
+
+    <button class="nav prev">&#10094;</button>
+    <button class="nav next">&#10095;</button>
+
+    <img id="modalImg">
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+
+    <div class="actions">
+        <button id="likeBtn">❤️ Like (<span id="likeCount">0</span>)</button>
+        <button id="downloadBtn">⬇ Download</button>
+    </div>
+
+    <div class="rating">
+        ⭐ Rate:
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+        (<span id="ratingValue">0</span>/5)
+    </div>
+
+    <div class="comments">
+        <h3>Comments</h3>
+        <ul id="commentList"></ul>
+        <input type="text" id="commentInput" placeholder="Write a comment...">
+        <button id="addComment">Post</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
